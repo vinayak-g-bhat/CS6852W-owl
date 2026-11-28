@@ -1,0 +1,733 @@
+<?xml version="1.0"?>
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     ontologyIRI="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl">
+    <Prefix name="" IRI="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl/"/>
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xml" IRI="http://www.w3.org/XML/1998/namespace"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Declaration>
+        <Class IRI="#APIResource"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Action"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Actor"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AdministerAction"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AdministratorRole"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ApplicationIdentity"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AuthenticationProcess"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#CloudApplicationResource"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ComputeResource"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ConfigureAction"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#CredentialType"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#CustomerRole"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DatabaseResource"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DeleteAction"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DeviceIdentity"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#EmployeeRole"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ExecuteAction"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Human"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#HumanIdentity"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Identity"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#IdentityRole"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NetworkResource"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NonHuman"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NonHumanIdentity"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Permission"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ReadAction"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Resource"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ServiceProvider"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#StorageResource"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SupportUserRole"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Time"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Token"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#UpdateAction"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#VendorRole"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#WorkloadIdentity"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#WriteAction"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#Action"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#accepts"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#allowsAction"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#authenticates"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#belongTo"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#conveysRole"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#establishes"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#executes"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasCredentialType"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasExpiry"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasPermission"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasRole"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#identifies"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#isOwnedBy"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#issuedBy"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#onResource"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#owns"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#produces"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#provides"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#represents"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#requiresCredentialType"/>
+    </Declaration>
+    <SubClassOf>
+        <Class IRI="#APIResource"/>
+        <Class IRI="#Resource"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#AdministerAction"/>
+        <Class IRI="#Action"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#AdministratorRole"/>
+        <Class IRI="#IdentityRole"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ApplicationIdentity"/>
+        <Class IRI="#Identity"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#CloudApplicationResource"/>
+        <Class IRI="#Resource"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ComputeResource"/>
+        <Class IRI="#Resource"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ConfigureAction"/>
+        <Class IRI="#Action"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#CustomerRole"/>
+        <Class IRI="#IdentityRole"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DatabaseResource"/>
+        <Class IRI="#Resource"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DeleteAction"/>
+        <Class IRI="#Action"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DeviceIdentity"/>
+        <Class IRI="#Identity"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#EmployeeRole"/>
+        <Class IRI="#IdentityRole"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ExecuteAction"/>
+        <Class IRI="#Action"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Human"/>
+        <Class IRI="#Actor"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#HumanIdentity"/>
+        <Class IRI="#Identity"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NetworkResource"/>
+        <Class IRI="#Resource"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NonHuman"/>
+        <Class IRI="#Actor"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NonHumanIdentity"/>
+        <Class IRI="#Identity"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ReadAction"/>
+        <Class IRI="#Action"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#StorageResource"/>
+        <Class IRI="#Resource"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SupportUserRole"/>
+        <Class IRI="#IdentityRole"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#UpdateAction"/>
+        <Class IRI="#Action"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#VendorRole"/>
+        <Class IRI="#IdentityRole"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#WorkloadIdentity"/>
+        <Class IRI="#Identity"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#WriteAction"/>
+        <Class IRI="#Action"/>
+    </SubClassOf>
+    <DisjointClasses>
+        <Class IRI="#APIResource"/>
+        <Class IRI="#CloudApplicationResource"/>
+        <Class IRI="#ComputeResource"/>
+        <Class IRI="#DatabaseResource"/>
+        <Class IRI="#NetworkResource"/>
+        <Class IRI="#StorageResource"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#Action"/>
+        <Class IRI="#Actor"/>
+        <Class IRI="#AuthenticationProcess"/>
+        <Class IRI="#CredentialType"/>
+        <Class IRI="#Identity"/>
+        <Class IRI="#IdentityRole"/>
+        <Class IRI="#Permission"/>
+        <Class IRI="#Resource"/>
+        <Class IRI="#ServiceProvider"/>
+        <Class IRI="#Time"/>
+        <Class IRI="#Token"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#Action"/>
+        <Class IRI="#Actor"/>
+        <Class IRI="#AuthenticationProcess"/>
+        <Class IRI="#Identity"/>
+        <Class IRI="#IdentityRole"/>
+        <Class IRI="#Permission"/>
+        <Class IRI="#Resource"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#Action"/>
+        <Class IRI="#Actor"/>
+        <Class IRI="#AuthenticationProcess"/>
+        <Class IRI="#Identity"/>
+        <Class IRI="#IdentityRole"/>
+        <Class IRI="#Permission"/>
+        <Class IRI="#Resource"/>
+        <Class IRI="#ServiceProvider"/>
+        <Class IRI="#Time"/>
+        <Class IRI="#Token"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#Action"/>
+        <Class IRI="#Actor"/>
+        <Class IRI="#AuthenticationProcess"/>
+        <Class IRI="#Identity"/>
+        <Class IRI="#IdentityRole"/>
+        <Class IRI="#Permission"/>
+        <Class IRI="#Resource"/>
+        <Class IRI="#ServiceProvider"/>
+        <Class IRI="#Token"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#Action"/>
+        <Class IRI="#Actor"/>
+        <Class IRI="#AuthenticationProcess"/>
+        <Class IRI="#Identity"/>
+        <Class IRI="#IdentityRole"/>
+        <Class IRI="#Permission"/>
+        <Class IRI="#Resource"/>
+        <Class IRI="#Token"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#Action"/>
+        <Class IRI="#Actor"/>
+        <Class IRI="#Identity"/>
+        <Class IRI="#IdentityRole"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#Action"/>
+        <Class IRI="#Actor"/>
+        <Class IRI="#Identity"/>
+        <Class IRI="#IdentityRole"/>
+        <Class IRI="#Permission"/>
+        <Class IRI="#Resource"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#Action"/>
+        <Class IRI="#Actor"/>
+        <Class IRI="#Identity"/>
+        <Class IRI="#IdentityRole"/>
+        <Class IRI="#Resource"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#Actor"/>
+        <Class IRI="#Identity"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#Actor"/>
+        <Class IRI="#Identity"/>
+        <Class IRI="#IdentityRole"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#AdministerAction"/>
+        <Class IRI="#ConfigureAction"/>
+        <Class IRI="#DeleteAction"/>
+        <Class IRI="#ExecuteAction"/>
+        <Class IRI="#ReadAction"/>
+        <Class IRI="#UpdateAction"/>
+        <Class IRI="#WriteAction"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#AdministratorRole"/>
+        <Class IRI="#CustomerRole"/>
+        <Class IRI="#EmployeeRole"/>
+        <Class IRI="#SupportUserRole"/>
+        <Class IRI="#VendorRole"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#ApplicationIdentity"/>
+        <Class IRI="#DeviceIdentity"/>
+        <Class IRI="#HumanIdentity"/>
+        <Class IRI="#NonHumanIdentity"/>
+        <Class IRI="#WorkloadIdentity"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#Human"/>
+        <Class IRI="#NonHuman"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#HumanIdentity"/>
+        <Class IRI="#NonHumanIdentity"/>
+    </DisjointClasses>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#Action"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#accepts"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#allowsAction"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#authenticates"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#belongTo"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#conveysRole"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#establishes"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#executes"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#hasCredentialType"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#hasExpiry"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#hasPermission"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#identifies"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#isOwnedBy"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#issuedBy"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#onResource"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#owns"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#produces"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#provides"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#represents"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#requiresCredentialType"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <DisjointObjectProperties>
+        <ObjectProperty IRI="#Action"/>
+        <ObjectProperty IRI="#accepts"/>
+        <ObjectProperty IRI="#allowsAction"/>
+        <ObjectProperty IRI="#authenticates"/>
+        <ObjectProperty IRI="#belongTo"/>
+        <ObjectProperty IRI="#conveysRole"/>
+        <ObjectProperty IRI="#establishes"/>
+        <ObjectProperty IRI="#executes"/>
+        <ObjectProperty IRI="#hasCredentialType"/>
+        <ObjectProperty IRI="#hasExpiry"/>
+        <ObjectProperty IRI="#hasPermission"/>
+        <ObjectProperty IRI="#hasRole"/>
+        <ObjectProperty IRI="#identifies"/>
+        <ObjectProperty IRI="#isOwnedBy"/>
+        <ObjectProperty IRI="#issuedBy"/>
+        <ObjectProperty IRI="#onResource"/>
+        <ObjectProperty IRI="#owns"/>
+        <ObjectProperty IRI="#produces"/>
+        <ObjectProperty IRI="#provides"/>
+        <ObjectProperty IRI="#represents"/>
+    </DisjointObjectProperties>
+    <DisjointObjectProperties>
+        <ObjectProperty IRI="#Action"/>
+        <ObjectProperty IRI="#accepts"/>
+        <ObjectProperty IRI="#allowsAction"/>
+        <ObjectProperty IRI="#authenticates"/>
+        <ObjectProperty IRI="#belongTo"/>
+        <ObjectProperty IRI="#conveysRole"/>
+        <ObjectProperty IRI="#establishes"/>
+        <ObjectProperty IRI="#executes"/>
+        <ObjectProperty IRI="#hasCredentialType"/>
+        <ObjectProperty IRI="#hasExpiry"/>
+        <ObjectProperty IRI="#hasPermission"/>
+        <ObjectProperty IRI="#hasRole"/>
+        <ObjectProperty IRI="#identifies"/>
+        <ObjectProperty IRI="#isOwnedBy"/>
+        <ObjectProperty IRI="#issuedBy"/>
+        <ObjectProperty IRI="#onResource"/>
+        <ObjectProperty IRI="#owns"/>
+        <ObjectProperty IRI="#produces"/>
+        <ObjectProperty IRI="#provides"/>
+        <ObjectProperty IRI="#represents"/>
+        <ObjectProperty IRI="#requiresCredentialType"/>
+    </DisjointObjectProperties>
+    <DisjointObjectProperties>
+        <ObjectProperty IRI="#Action"/>
+        <ObjectProperty IRI="#accepts"/>
+        <ObjectProperty IRI="#allowsAction"/>
+        <ObjectProperty IRI="#authenticates"/>
+        <ObjectProperty IRI="#conveysRole"/>
+        <ObjectProperty IRI="#establishes"/>
+        <ObjectProperty IRI="#executes"/>
+        <ObjectProperty IRI="#hasCredentialType"/>
+        <ObjectProperty IRI="#hasExpiry"/>
+        <ObjectProperty IRI="#hasPermission"/>
+        <ObjectProperty IRI="#identifies"/>
+        <ObjectProperty IRI="#isOwnedBy"/>
+        <ObjectProperty IRI="#issuedBy"/>
+        <ObjectProperty IRI="#onResource"/>
+        <ObjectProperty IRI="#owns"/>
+        <ObjectProperty IRI="#produces"/>
+        <ObjectProperty IRI="#provides"/>
+        <ObjectProperty IRI="#represents"/>
+    </DisjointObjectProperties>
+    <DisjointObjectProperties>
+        <ObjectProperty IRI="#accepts"/>
+        <ObjectProperty IRI="#allowsAction"/>
+        <ObjectProperty IRI="#authenticates"/>
+        <ObjectProperty IRI="#conveysRole"/>
+        <ObjectProperty IRI="#establishes"/>
+        <ObjectProperty IRI="#executes"/>
+        <ObjectProperty IRI="#hasCredentialType"/>
+        <ObjectProperty IRI="#hasExpiry"/>
+        <ObjectProperty IRI="#hasPermission"/>
+        <ObjectProperty IRI="#identifies"/>
+        <ObjectProperty IRI="#isOwnedBy"/>
+        <ObjectProperty IRI="#issuedBy"/>
+        <ObjectProperty IRI="#onResource"/>
+        <ObjectProperty IRI="#owns"/>
+        <ObjectProperty IRI="#produces"/>
+        <ObjectProperty IRI="#provides"/>
+        <ObjectProperty IRI="#represents"/>
+    </DisjointObjectProperties>
+    <DisjointObjectProperties>
+        <ObjectProperty IRI="#accepts"/>
+        <ObjectProperty IRI="#authenticates"/>
+        <ObjectProperty IRI="#conveysRole"/>
+        <ObjectProperty IRI="#establishes"/>
+        <ObjectProperty IRI="#executes"/>
+        <ObjectProperty IRI="#hasCredentialType"/>
+        <ObjectProperty IRI="#hasExpiry"/>
+        <ObjectProperty IRI="#hasPermission"/>
+        <ObjectProperty IRI="#identifies"/>
+        <ObjectProperty IRI="#isOwnedBy"/>
+        <ObjectProperty IRI="#issuedBy"/>
+        <ObjectProperty IRI="#onResource"/>
+        <ObjectProperty IRI="#owns"/>
+        <ObjectProperty IRI="#produces"/>
+        <ObjectProperty IRI="#provides"/>
+        <ObjectProperty IRI="#represents"/>
+    </DisjointObjectProperties>
+    <DisjointObjectProperties>
+        <ObjectProperty IRI="#accepts"/>
+        <ObjectProperty IRI="#authenticates"/>
+        <ObjectProperty IRI="#conveysRole"/>
+        <ObjectProperty IRI="#establishes"/>
+        <ObjectProperty IRI="#executes"/>
+        <ObjectProperty IRI="#hasCredentialType"/>
+        <ObjectProperty IRI="#hasExpiry"/>
+        <ObjectProperty IRI="#hasPermission"/>
+        <ObjectProperty IRI="#identifies"/>
+        <ObjectProperty IRI="#isOwnedBy"/>
+        <ObjectProperty IRI="#issuedBy"/>
+        <ObjectProperty IRI="#owns"/>
+        <ObjectProperty IRI="#produces"/>
+        <ObjectProperty IRI="#provides"/>
+        <ObjectProperty IRI="#represents"/>
+    </DisjointObjectProperties>
+    <DisjointObjectProperties>
+        <ObjectProperty IRI="#accepts"/>
+        <ObjectProperty IRI="#authenticates"/>
+        <ObjectProperty IRI="#conveysRole"/>
+        <ObjectProperty IRI="#establishes"/>
+        <ObjectProperty IRI="#hasCredentialType"/>
+        <ObjectProperty IRI="#hasExpiry"/>
+        <ObjectProperty IRI="#hasPermission"/>
+        <ObjectProperty IRI="#identifies"/>
+        <ObjectProperty IRI="#isOwnedBy"/>
+        <ObjectProperty IRI="#issuedBy"/>
+        <ObjectProperty IRI="#owns"/>
+        <ObjectProperty IRI="#produces"/>
+        <ObjectProperty IRI="#provides"/>
+        <ObjectProperty IRI="#represents"/>
+    </DisjointObjectProperties>
+    <DisjointObjectProperties>
+        <ObjectProperty IRI="#accepts"/>
+        <ObjectProperty IRI="#authenticates"/>
+        <ObjectProperty IRI="#conveysRole"/>
+        <ObjectProperty IRI="#hasCredentialType"/>
+        <ObjectProperty IRI="#hasExpiry"/>
+        <ObjectProperty IRI="#hasPermission"/>
+        <ObjectProperty IRI="#identifies"/>
+        <ObjectProperty IRI="#isOwnedBy"/>
+        <ObjectProperty IRI="#issuedBy"/>
+        <ObjectProperty IRI="#owns"/>
+        <ObjectProperty IRI="#produces"/>
+        <ObjectProperty IRI="#provides"/>
+        <ObjectProperty IRI="#represents"/>
+    </DisjointObjectProperties>
+    <DisjointObjectProperties>
+        <ObjectProperty IRI="#accepts"/>
+        <ObjectProperty IRI="#authenticates"/>
+        <ObjectProperty IRI="#conveysRole"/>
+        <ObjectProperty IRI="#hasCredentialType"/>
+        <ObjectProperty IRI="#hasExpiry"/>
+        <ObjectProperty IRI="#hasPermission"/>
+        <ObjectProperty IRI="#identifies"/>
+        <ObjectProperty IRI="#isOwnedBy"/>
+        <ObjectProperty IRI="#issuedBy"/>
+        <ObjectProperty IRI="#owns"/>
+        <ObjectProperty IRI="#produces"/>
+        <ObjectProperty IRI="#represents"/>
+    </DisjointObjectProperties>
+    <DisjointObjectProperties>
+        <ObjectProperty IRI="#accepts"/>
+        <ObjectProperty IRI="#authenticates"/>
+        <ObjectProperty IRI="#hasCredentialType"/>
+        <ObjectProperty IRI="#hasExpiry"/>
+        <ObjectProperty IRI="#hasPermission"/>
+        <ObjectProperty IRI="#identifies"/>
+        <ObjectProperty IRI="#isOwnedBy"/>
+        <ObjectProperty IRI="#issuedBy"/>
+        <ObjectProperty IRI="#owns"/>
+        <ObjectProperty IRI="#produces"/>
+        <ObjectProperty IRI="#represents"/>
+    </DisjointObjectProperties>
+    <DisjointObjectProperties>
+        <ObjectProperty IRI="#accepts"/>
+        <ObjectProperty IRI="#authenticates"/>
+        <ObjectProperty IRI="#hasCredentialType"/>
+        <ObjectProperty IRI="#hasExpiry"/>
+        <ObjectProperty IRI="#hasPermission"/>
+        <ObjectProperty IRI="#identifies"/>
+        <ObjectProperty IRI="#isOwnedBy"/>
+        <ObjectProperty IRI="#issuedBy"/>
+        <ObjectProperty IRI="#owns"/>
+        <ObjectProperty IRI="#represents"/>
+    </DisjointObjectProperties>
+    <DisjointObjectProperties>
+        <ObjectProperty IRI="#accepts"/>
+        <ObjectProperty IRI="#authenticates"/>
+        <ObjectProperty IRI="#hasCredentialType"/>
+        <ObjectProperty IRI="#hasExpiry"/>
+        <ObjectProperty IRI="#hasPermission"/>
+        <ObjectProperty IRI="#identifies"/>
+        <ObjectProperty IRI="#isOwnedBy"/>
+        <ObjectProperty IRI="#owns"/>
+    </DisjointObjectProperties>
+    <DisjointObjectProperties>
+        <ObjectProperty IRI="#authenticates"/>
+        <ObjectProperty IRI="#hasCredentialType"/>
+        <ObjectProperty IRI="#hasExpiry"/>
+        <ObjectProperty IRI="#hasPermission"/>
+        <ObjectProperty IRI="#identifies"/>
+    </DisjointObjectProperties>
+    <DisjointObjectProperties>
+        <ObjectProperty IRI="#authenticates"/>
+        <ObjectProperty IRI="#hasCredentialType"/>
+        <ObjectProperty IRI="#hasExpiry"/>
+        <ObjectProperty IRI="#hasPermission"/>
+        <ObjectProperty IRI="#identifies"/>
+        <ObjectProperty IRI="#isOwnedBy"/>
+    </DisjointObjectProperties>
+    <DisjointObjectProperties>
+        <ObjectProperty IRI="#authenticates"/>
+        <ObjectProperty IRI="#hasCredentialType"/>
+        <ObjectProperty IRI="#hasExpiry"/>
+        <ObjectProperty IRI="#hasPermission"/>
+        <ObjectProperty IRI="#identifies"/>
+        <ObjectProperty IRI="#isOwnedBy"/>
+        <ObjectProperty IRI="#owns"/>
+    </DisjointObjectProperties>
+    <DisjointObjectProperties>
+        <ObjectProperty IRI="#authenticates"/>
+        <ObjectProperty IRI="#hasCredentialType"/>
+        <ObjectProperty IRI="#hasPermission"/>
+        <ObjectProperty IRI="#identifies"/>
+    </DisjointObjectProperties>
+    <DisjointObjectProperties>
+        <ObjectProperty IRI="#authenticates"/>
+        <ObjectProperty IRI="#hasPermission"/>
+        <ObjectProperty IRI="#identifies"/>
+    </DisjointObjectProperties>
+    <DisjointObjectProperties>
+        <ObjectProperty IRI="#authenticates"/>
+        <ObjectProperty IRI="#identifies"/>
+    </DisjointObjectProperties>
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

@@ -1,0 +1,921 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl/"
+     xml:base="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Action -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Action">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#accepts -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#accepts">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#allowsAction -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#allowsAction">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#authenticates -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#authenticates">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <owl:propertyDisjointWith rdf:resource="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#identifies"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#belongTo -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#belongTo">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#conveysRole -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#conveysRole">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#establishes -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#establishes">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#executes -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#executes">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasCredentialType -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasCredentialType">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasExpiry -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasExpiry">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasPermission -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasPermission">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasRole -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasRole"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#identifies -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#identifies">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#isOwnedBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#isOwnedBy">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#issuedBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#issuedBy">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#onResource -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#onResource">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#owns -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#owns">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#produces -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#produces">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#provides -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#provides">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#represents -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#represents">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#requiresCredentialType -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#requiresCredentialType">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#APIResource -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#APIResource">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Resource"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Action -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Action"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Actor -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Actor">
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Identity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#AdministerAction -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#AdministerAction">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#AdministratorRole -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#AdministratorRole">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#IdentityRole"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#ApplicationIdentity -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#ApplicationIdentity">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Identity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#AuthenticationProcess -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#AuthenticationProcess"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#CloudApplicationResource -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#CloudApplicationResource">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Resource"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#ComputeResource -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#ComputeResource">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Resource"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#ConfigureAction -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#ConfigureAction">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#CredentialType -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#CredentialType"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#CustomerRole -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#CustomerRole">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#IdentityRole"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#DatabaseResource -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#DatabaseResource">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Resource"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#DeleteAction -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#DeleteAction">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#DeviceIdentity -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#DeviceIdentity">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Identity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#EmployeeRole -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#EmployeeRole">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#IdentityRole"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#ExecuteAction -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#ExecuteAction">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Human -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Human">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Actor"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#NonHuman"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#HumanIdentity -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#HumanIdentity">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Identity"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#NonHumanIdentity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Identity -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Identity"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#IdentityRole -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#IdentityRole"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#NetworkResource -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#NetworkResource">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Resource"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#NonHuman -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#NonHuman">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Actor"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#NonHumanIdentity -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#NonHumanIdentity">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Identity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Permission -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Permission"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#ReadAction -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#ReadAction">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Resource -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Resource"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#ServiceProvider -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#ServiceProvider"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#StorageResource -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#StorageResource">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Resource"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#SupportUserRole -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#SupportUserRole">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#IdentityRole"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Time -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Time"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Token -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Token"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#UpdateAction -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#UpdateAction">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#VendorRole -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#VendorRole">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#IdentityRole"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#WorkloadIdentity -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#WorkloadIdentity">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Identity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#WriteAction -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#WriteAction">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // General axioms
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#APIResource"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#CloudApplicationResource"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#ComputeResource"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#DatabaseResource"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#NetworkResource"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#StorageResource"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Action"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Actor"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#AuthenticationProcess"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#CredentialType"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Identity"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#IdentityRole"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Permission"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Resource"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#ServiceProvider"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Time"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Token"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Action"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Actor"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#AuthenticationProcess"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Identity"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#IdentityRole"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Permission"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Resource"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Action"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Actor"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#AuthenticationProcess"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Identity"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#IdentityRole"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Permission"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Resource"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#ServiceProvider"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Time"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Token"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Action"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Actor"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#AuthenticationProcess"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Identity"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#IdentityRole"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Permission"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Resource"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#ServiceProvider"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Token"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Action"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Actor"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#AuthenticationProcess"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Identity"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#IdentityRole"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Permission"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Resource"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Token"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Action"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Actor"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Identity"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#IdentityRole"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Action"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Actor"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Identity"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#IdentityRole"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Permission"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Resource"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Action"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Actor"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Identity"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#IdentityRole"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Resource"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Actor"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Identity"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#IdentityRole"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#AdministerAction"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#ConfigureAction"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#DeleteAction"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#ExecuteAction"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#ReadAction"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#UpdateAction"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#WriteAction"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#AdministratorRole"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#CustomerRole"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#EmployeeRole"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#SupportUserRole"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#VendorRole"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#ApplicationIdentity"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#DeviceIdentity"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#HumanIdentity"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#NonHumanIdentity"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#WorkloadIdentity"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointProperties"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Action"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#accepts"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#allowsAction"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#authenticates"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#belongTo"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#conveysRole"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#establishes"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#executes"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasCredentialType"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasExpiry"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasPermission"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasRole"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#identifies"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#isOwnedBy"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#issuedBy"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#onResource"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#owns"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#produces"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#provides"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#represents"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointProperties"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Action"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#accepts"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#allowsAction"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#authenticates"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#belongTo"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#conveysRole"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#establishes"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#executes"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasCredentialType"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasExpiry"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasPermission"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasRole"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#identifies"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#isOwnedBy"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#issuedBy"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#onResource"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#owns"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#produces"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#provides"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#represents"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#requiresCredentialType"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointProperties"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#Action"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#accepts"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#allowsAction"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#authenticates"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#conveysRole"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#establishes"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#executes"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasCredentialType"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasExpiry"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasPermission"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#identifies"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#isOwnedBy"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#issuedBy"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#onResource"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#owns"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#produces"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#provides"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#represents"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointProperties"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#accepts"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#allowsAction"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#authenticates"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#conveysRole"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#establishes"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#executes"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasCredentialType"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasExpiry"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasPermission"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#identifies"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#isOwnedBy"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#issuedBy"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#onResource"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#owns"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#produces"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#provides"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#represents"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointProperties"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#accepts"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#authenticates"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#conveysRole"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#establishes"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#executes"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasCredentialType"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasExpiry"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasPermission"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#identifies"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#isOwnedBy"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#issuedBy"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#onResource"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#owns"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#produces"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#provides"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#represents"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointProperties"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#accepts"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#authenticates"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#conveysRole"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#establishes"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#executes"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasCredentialType"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasExpiry"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasPermission"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#identifies"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#isOwnedBy"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#issuedBy"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#owns"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#produces"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#provides"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#represents"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointProperties"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#accepts"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#authenticates"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#conveysRole"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#establishes"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasCredentialType"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasExpiry"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasPermission"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#identifies"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#isOwnedBy"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#issuedBy"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#owns"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#produces"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#provides"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#represents"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointProperties"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#accepts"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#authenticates"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#conveysRole"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasCredentialType"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasExpiry"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasPermission"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#identifies"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#isOwnedBy"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#issuedBy"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#owns"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#produces"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#provides"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#represents"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointProperties"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#accepts"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#authenticates"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#conveysRole"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasCredentialType"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasExpiry"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasPermission"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#identifies"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#isOwnedBy"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#issuedBy"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#owns"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#produces"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#represents"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointProperties"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#accepts"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#authenticates"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasCredentialType"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasExpiry"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasPermission"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#identifies"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#isOwnedBy"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#issuedBy"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#owns"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#produces"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#represents"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointProperties"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#accepts"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#authenticates"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasCredentialType"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasExpiry"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasPermission"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#identifies"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#isOwnedBy"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#issuedBy"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#owns"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#represents"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointProperties"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#accepts"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#authenticates"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasCredentialType"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasExpiry"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasPermission"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#identifies"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#isOwnedBy"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#owns"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointProperties"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#authenticates"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasCredentialType"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasExpiry"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasPermission"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#identifies"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointProperties"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#authenticates"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasCredentialType"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasExpiry"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasPermission"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#identifies"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#isOwnedBy"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointProperties"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#authenticates"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasCredentialType"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasExpiry"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasPermission"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#identifies"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#isOwnedBy"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#owns"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointProperties"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#authenticates"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasCredentialType"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasPermission"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#identifies"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointProperties"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#authenticates"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#hasPermission"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sug3cob/ontologies/2026/10/CloudAuthenticationAuthorization.owl#identifies"/>
+        </owl:members>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
